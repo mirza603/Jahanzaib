@@ -87,7 +87,7 @@ export default function BannerSection() {
               <div className="video__area">
                 <img src="/assets/img/banner/bn-arrow.png" className="vid__arrow" alt="img" />
                 <a
-                  href="https://www.youtube.com/watch?v=zFuJgOiUEso&ab_channel=SujithRajendran"
+                  href="#!"
                   className="video__80 video-btn"
                 >
                   <i className="bi bi-play-fill"></i>
