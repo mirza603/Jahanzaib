@@ -4,8 +4,8 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Matias - Personal Portfolio Template",
-  description: "Personal portfolio built with Next.js",
+  title: "Muhammad Jahanzaib Khawja – AI-Driven Performance & Growth Marketer",
+  description: "Muhammad Jahanzaib Khawja – AI-Driven Performance & Growth Marketer",
 };
 
 export default function RootLayout({

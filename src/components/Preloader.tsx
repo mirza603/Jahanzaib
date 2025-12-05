@@ -3,9 +3,9 @@ export default function Preloader() {
     <div className="preloader__matias">
       <div className="box text-center">
         <div className="matias mb-10">
-          <img src="/assets/img/banner/banner-man.png" alt="img" />
+          <img src="/assets/img/jahanzaib-removebg-preview.png" alt="img" />
         </div>
-        <span className="fz-30 mati fw-600 text-uppercase">Matias</span>
+        <span className="fz-30 mati fw-600 text-uppercase">Jahanzaib</span>
       </div>
     </div>
   );

@@ -35,11 +35,11 @@ export default function BlogSection() {
                           </h3>
                         </div>
                       </div>
-                      <a href="/assets/img/blog/opa-blog.png" className="opa__thumb imgc">
+                      <a href="#!" className="opa__thumb">
                         <img src="/assets/img/blog/opa-blog.png" alt="img-opa" />
                       </a>
                     </div>
-                    <a href="/assets/img/blog/opa-blog.png" className="common__icon imgc">
+                    <a href="#!" className="common__icon">
                       <i className="bi bi-eye"></i>
                     </a>
                   </div>

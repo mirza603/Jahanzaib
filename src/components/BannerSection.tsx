@@ -18,19 +18,11 @@ export default function BannerSection() {
               <li>
                 <a href="#about">About</a>
               </li>
-              <li>
+              {/* <li>
                 <a href="#prot">Work</a>
-              </li>
-              <li>
+              </li> */}
+                <li>
                 <a href="#services">Services</a>
-                <ul className="sub-menu">
-                  <li>
-                    <a href="#services">Service</a>
-                  </li>
-                  <li>
-                    <a href="#services">Service Details</a>
-                  </li>
-                </ul>
               </li>
               <li>
                 <a href="#testi">Testimonial</a>
@@ -81,8 +73,8 @@ export default function BannerSection() {
                 </span>
               </a>
               <h1>
-                <span className="hone"> Creative Visual</span>
-                <span className="d-block designers" data-text="Designer">Designer</span>
+                <span className="hone"> AI-Driven Performance </span>
+                <span className="d-block designers" data-text="Growth Marketer">Growth Marketer</span>
               </h1>
               <div className="video__area">
                 <img src="/assets/img/banner/bn-arrow.png" className="vid__arrow" alt="img" />
@@ -98,7 +90,7 @@ export default function BannerSection() {
           </div>
           <div className="col-lg-4">
             <div className="banner__thumb" data-aos="fade-up-right" data-aos-duration="300">
-              <img src="/assets/img/banner/banner-man.png" alt="man-img" />
+              <img src="/assets/img/jahanzaib-removebg-preview.png" alt="man-img" />
             </div>
           </div>
         </div>
@@ -109,7 +101,7 @@ export default function BannerSection() {
           <a href="#0">
             <img src="/assets/img/banner/dial.png" alt="img" />
           </a>
-          <a href="#0">(+02)-574-328-301</a>
+          <a href="#0"> (+971)-56900-4338</a>
         </div>
         <div className="right__infoscroll">
           <a href="#prot" className="scroll">
@@ -133,27 +125,17 @@ export default function BannerSection() {
         <div className="banner__xlsocial">
           <ul className="banner__soci d-grid justify-content-center">
             <li>
-              <a href="#0">
+              <a href="https://www.facebook.com/MuhammadJahanzaibKhawja">
                 <i className="bi bi-facebook"></i>
               </a>
             </li>
             <li>
-              <a href="#0">
-                <i className="bi bi-twitter"></i>
-              </a>
-            </li>
-            <li>
-              <a href="#0">
+              <a href="https://www.instagram.com/muhammadjahanzaibkhawja">
                 <i className="bi bi-instagram"></i>
               </a>
             </li>
             <li>
-              <a href="#0">
-                <i className="bi bi-globe"></i>
-              </a>
-            </li>
-            <li>
-              <a href="#0">
+              <a href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/">
                 <i className="bi bi-linkedin"></i>
               </a>
             </li>

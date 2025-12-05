@@ -10,8 +10,9 @@ export default function ProjectMeetingSection() {
                   Need a Project?
                 </span>
                 <h2 className="fw-500" data-aos="fade-down" data-aos-duration="1600">
-                  Let's work together. fixed a meeting
+                  Let's Build Your Growth System
                 </h2>
+                <p>I work with businesses that are ready to attract better clients, automate lead generation, and scale sustainably</p>
               </div>
               <div className="about__contbox__item pb-30" data-aos="fade-up" data-aos-duration="1000">
                 <span className="icon">
@@ -19,16 +20,16 @@ export default function ProjectMeetingSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">Email</span>
-                  <a href="#0">davidmatias333@gmail.com</a>
+                  <a href="#0">Contact@muhammadjahanzaib.com</a>
                 </span>
               </div>
               <div className="about__contbox__item pb-30 pt-30" data-aos="fade-up" data-aos-duration="1500">
                 <span className="icon">
-                  <i className="bi bi-geo-alt"></i>
+                  <i className="bi bi-phone"></i>
                 </span>
                 <span className="box">
-                  <span className="ptext fz-18 mb-1 d-block">Location</span>
-                  <a href="#0">Victoria Street London, England</a>
+                  <span className="ptext fz-18 mb-1 d-block">WhatsApp</span>
+                  <a href="#0">(+971) 5690 04338</a>
                 </span>
               </div>
             </div>

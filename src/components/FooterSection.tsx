@@ -9,35 +9,36 @@ export default function FooterSection() {
           <div className="row g-4">
             <div className="col-lg-6">
               <div className="get__content">
+                <h2 className="mb-4">Ready to Build Your Growth System?</h2>
                 <p>
-                  Hello, I'm David Matias, Website & User Interface Designer based in London.
+                  Let's talk about how Marketing, AI, branding, and automation can scale your business.
                 </p>
-                <a href="#0">davidmatias333@gmail.com</a>
+                <a href="#0">Contact@muhammadjahanzaib.com</a>
               </div>
             </div>
             <div className="col-lg-6">
               <div className="get__rightcontetn">
                 <div className="row g-4">
                   <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="#0" className="social__footer">
+                    <a href="https://www.facebook.com/MuhammadJahanzaibKhawja" className="social__footer">
                       Facebook<i className="bi bi-arrow-right"></i>
                     </a>
                   </div>
                   <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="#0" className="social__footer">
+                    <a href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/" className="social__footer">
+                      Linkedin<i className="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                  <div className="col-lg-6 col-md-6 col-sm-6 m-auto mt-4">
+                    <a href="https://www.instagram.com/muhammadjahanzaibkhawja" className="social__footer">
                       Instagram<i className="bi bi-arrow-right"></i>
                     </a>
                   </div>
-                  <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="#0" className="social__footer">
-                      Dribble<i className="bi bi-arrow-right"></i>
-                    </a>
-                  </div>
-                  <div className="col-lg-6 col-md-6 col-sm-6">
+                  {/* <div className="col-lg-6 col-md-6 col-sm-6">
                     <a href="#0" className="social__footer">
                       Webflow<i className="bi bi-arrow-right"></i>
                     </a>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
@@ -49,7 +50,7 @@ export default function FooterSection() {
           <div className="copyright">
             <p className="white">
               {" "}
-              Copyright © 2025 <a href="#" className="base">Matias.</a> All rights reserved.
+              Copyright © 2025 <a href="#" className="base">Muhammad Jahanzaib Khawja</a> All rights reserved.
             </p>
             <ul className="terms">
               <li>

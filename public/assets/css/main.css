@@ -2209,7 +2209,7 @@ p {
   border-color: var(--base);
 }
 .banner__content h1 {
-  font-size: 116px;
+  font-size: 80px;
   margin-bottom: 50px;
 }
 .banner__content .video__area {
@@ -2234,7 +2234,7 @@ p {
     padding-bottom: 16px;
   }
   .banner__content h1 {
-    font-size: 86px;
+    font-size: 60px;
     margin-bottom: 50px;
   }
   .banner__content .video__area {
@@ -2507,6 +2507,7 @@ p {
   animation: pulse-width 3s ease-in infinite;
   -webkit-text-stroke-width: 1px;
   -webkit-text-stroke-color: var(--base);
+   white-space: nowrap;
 }
 
 @keyframes pulse-width {

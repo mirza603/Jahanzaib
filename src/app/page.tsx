@@ -22,8 +22,8 @@ export default function Home() {
       <TextSliderOne />
       <AboutSection />
       <TextSliderTwo />
-      <AwardsSection />
-      <ProjectsSection />
+      {/* <AwardsSection /> */}
+      {/* <ProjectsSection /> */}
       <ProjectMeetingSection />
       <ServicesSection />
       <ProcessSection />
