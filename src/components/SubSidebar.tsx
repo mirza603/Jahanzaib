@@ -9,20 +9,20 @@ export default function SubSidebar() {
           <img src="/assets/img/logo/logo.png" alt="img" />
         </a>
         <p>
-          Neque porro quisquam est, qui dolorem ipsum quia dolor sit consectetur, aliquam quaerats voluptatem. Ut enim ad minima veniam, exercitationem laboriosam, nisi ut aliquid ex ea autem velit esse quam nihil
+          I help businesses build scalable marketing systems that attract qualified leads, automate client acquisition, and grow with AI and performance marketing. 
         </p>
         <div className="sub__contact-left d-grid">
           <div className="sub__contac-item">
             <div className="content">
-              <span className="address d-block">address</span>
-              <span className="textp">Victoria Street London,</span>
+              <span className="address d-block">Location</span>
+              <span className="textp">Dubai, UAE</span>
             </div>
           </div>
           <div className="sub__contac-item">
             <div className="content">
               <span className="address d-block">email</span>
               <a href="javascript:void(0)" className="textp">
-                matias999@.com
+                 contact@muhammadjahanzaib.com
               </a>
             </div>
           </div>
@@ -30,7 +30,7 @@ export default function SubSidebar() {
             <div className="content">
               <span className="address d-block">call now</span>
               <a href="jasacript:void(0)" className="textp">
-                +98 4758 2154 021
+                (+971)-56900-4338
               </a>
             </div>
           </div>
@@ -38,23 +38,18 @@ export default function SubSidebar() {
         <div className="sub__contact-right mb-80 position-relative">
           <ul className="social d-flex gap-3">
             <li>
-              <a href="javascript:void(0)">
+              <a href="https://www.facebook.com/MuhammadJahanzaibKhawja">
                 <i className="bi bi-facebook"></i>
               </a>
             </li>
             <li>
-              <a href="javascript:void(0)">
-                <i className="bi bi-twitter"></i>
-              </a>
-            </li>
-            <li>
-              <a href="javascript:void(0)">
+              <a href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/">
                 <i className="bi bi-linkedin"></i>
               </a>
             </li>
             <li>
-              <a href="javascript:void(0)">
-                <i className="bi bi-youtube"></i>
+              <a href="https://www.instagram.com/muhammadjahanzaibkhawja">
+                <i className="bi bi-instagram"></i>
               </a>
             </li>
           </ul>

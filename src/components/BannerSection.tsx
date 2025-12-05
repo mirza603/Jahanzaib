@@ -101,7 +101,7 @@ export default function BannerSection() {
           <a href="#0">
             <img src="/assets/img/banner/dial.png" alt="img" />
           </a>
-          <a href="#0"> (+971)-56900-4338</a>
+          <a href="#0"> (+971)-56900-4338 </a>
         </div>
         <div className="right__infoscroll">
           <a href="#prot" className="scroll">
