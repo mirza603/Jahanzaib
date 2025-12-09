@@ -20,7 +20,6 @@ export default function FooterSection() {
                   <li className="fs-6">3M+ USD spent on Ads</li>
                   <li className="fs-6">40M+ USD Revenue Generated</li>
                 </ul>
-                {/* <Link href="mailto:Contact@muhammadjahanzaib.com" className="mt-4 d-block" style={{fontSize:'20px', color:'#FFF'}}>Contact@muhammadjahanzaib.com</Link> */}
               </div>
                  <div className="pro__metting__content">
               <div className="about__contbox__item pb-30" data-aos="fade-up" data-aos-duration="1000">
