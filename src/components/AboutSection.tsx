@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function AboutSection() {
   return (
     <section className="about__section pt-120 pb-120" id="about">
@@ -49,7 +51,7 @@ export default function AboutSection() {
                             <div className="abox">
                               <div className="about__contbox__item">
                                 <span className="ptext fz-18 mb-20 d-block">Email</span>
-                                <a href="#0">Branding, Lead gen, Growth AI, Automation & Funnels</a>
+                                <Link href="mailto:Contact@muhammadjahanzaib.com" style={{fontSize:'15px'}}>Contact@muhammadjahanzaib.com</Link>
                               </div>
                             </div>
                           </div>
@@ -57,7 +59,7 @@ export default function AboutSection() {
                             <div className="abox">
                               <div className="about__contbox__item">
                                 <span className="ptext fz-18 mb-20 d-block">Location</span>
-                                <a href="#0">Dubai, UAE</a>
+                                <Link href="#0">Dubai, UAE</Link>
                               </div>
                             </div>
                           </div>
@@ -65,7 +67,7 @@ export default function AboutSection() {
                             <div className="abox">
                               <div className="about__contbox__item">
                                 <span className="ptext fz-18 mb-20 d-block">Experience</span>
-                                <a href="#0">9+ Years in Performance & Growth Marketing</a>
+                                <Link href="#0">9+ Years in Performance & Growth Marketing</Link>
                               </div>
                             </div>
                           </div>
@@ -73,7 +75,7 @@ export default function AboutSection() {
                             <div className="abox">
                               <div className="about__contbox__item">
                                 <span className="ptext fz-18 mb-20 d-block">Specialisation</span>
-                                <a href="#0">Branding, Lead gen, Growth AI, Automation & Funnels</a>
+                                <Link href="#0">Branding, Lead gen, Growth AI, Automation & Funnels</Link>
                               </div>
                             </div>
                           </div>

@@ -8,7 +8,19 @@ export default function BannerSection() {
           <div className="header-wrapper">
             <div className="main__logo">
               <Link href="/" className="logo">
-                <img src="/assets/img/logo/logo.png" alt="logo" />
+                <div className="box text-center">
+                <span
+                  className="fz-30 mati fw-600 text-uppercase"
+                  style={{
+                    WebkitTextStrokeWidth: "1px",
+                    WebkitTextStrokeColor: "var(--base)",
+                    color: "transparent",
+                    letterSpacing: "8px",
+                  }}
+                >
+                  M.Jahanzaib
+                </span>
+              </div>
               </Link>
             </div>
             <ul className="main-menu">
@@ -16,47 +28,39 @@ export default function BannerSection() {
                 <Link href="/">Home</Link>
               </li>
               <li>
-                <a href="#about">About</a>
+                <Link href="#about">About</Link>
               </li>
               {/* <li>
-                <a href="#prot">Work</a>
+                <Link href="#prot">Work</Link>
               </li> */}
                 <li>
-                <a href="#services">Services</a>
+                <Link href="#services">Services</Link>
               </li>
               <li>
-                <a href="#testi">Testimonial</a>
+                <Link href="#testi">Testimonial</Link>
+              </li>
+               <li>
+                <Link href="#blog">Blog</Link>
               </li>
               <li>
-                <a href="#blog">Blog</a>
-                <ul className="sub-menu">
-                  <li className="subtwohober">
-                    <a href="#blog">Blog</a>
-                  </li>
-                  <li>
-                    <a href="#blog">Blog Details</a>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <a href="#contact">Contact</a>
+                <Link href="#contact">Contact</Link>
               </li>
             </ul>
             <div className="menu__components d-flex align-items-center">
-              <a href="#contact" className="d-flex fw-500 cmn--btn align-items-center gap-2">
+              <Link href="#contact" className="d-flex fw-500 cmn--btn align-items-center gap-2">
                 <span className="get__text">Let's Talk</span>
                 <span>
                   <i className="bi bi-arrow-right fz-20"></i>
                 </span>
-              </a>
+              </Link>
               <div className="header-bar d-lg-none">
                 <span></span>
                 <span></span>
                 <span></span>
               </div>
-              <div className="remove__click">
+              {/* <div className="remove__click">
                 <i className="bi bi-list"></i>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -66,31 +70,35 @@ export default function BannerSection() {
         <div className="row g-4">
           <div className="col-lg-8">
             <div className="banner__content">
-              <a href="#0" className="bn__currently">
+              <Link href="#0" className="bn__currently">
                 <span className="d-block">Currently available for freelance</span>
                 <span className="d-flex gap-4 align-items-center">
                   worldwide<i className="bi bi-arrow-up-right"></i>
                 </span>
-              </a>
+              </Link>
               <h1>
                 <span className="hone"> AI-Driven Performance </span>
                 <span className="d-block designers" data-text="Growth Marketer">Growth Marketer</span>
               </h1>
               <div className="video__area">
-                <img src="/assets/img/banner/bn-arrow.png" className="vid__arrow" alt="img" />
-                <a
-                  href="#!"
-                  className="video__80 video-btn"
-                >
-                  <i className="bi bi-play-fill"></i>
-                </a>
-                <span className="proces">Work Process</span>
+                <Link href="#contact" className="d-flex fw-500 cmn--btn align-items-center gap-2">
+                <span className="get__text">Book Strategy Call</span>
+                <span>
+                  <i className="bi bi-arrow-right fz-20"></i>
+                </span>
+              </Link>
+              <Link href="#contact" className="fw-500 cmn--btn align-items-center gap-2 d-none d-sm-flex d-md-flex d-lg-flex d-xl-flex">
+                <span className="get__text">Explore My Work</span>
+                <span>
+                  <i className="bi bi-arrow-right fz-20"></i>
+                </span>
+              </Link>
               </div>
             </div>
           </div>
           <div className="col-lg-4">
-            <div className="banner__thumb" data-aos="fade-up-right" data-aos-duration="300">
-              <img src="/assets/img/jahanzaib-removebg-preview.png" alt="man-img" />
+            <div className="banner__thumb" >
+              <img src="/assets/img/man.png" alt="man-img" />
             </div>
           </div>
         </div>
@@ -98,46 +106,46 @@ export default function BannerSection() {
 
       <div className="banner__leftinfo">
         <div className="left__infomobile">
-          <a href="#0">
+          <Link href="#0">
             <img src="/assets/img/banner/dial.png" alt="img" />
-          </a>
-          <a href="#0"> (+971)-56900-4338 </a>
+          </Link>
+          <Link href="#0"> (+971)-56900-4338 </Link>
         </div>
         <div className="right__infoscroll">
-          <a href="#prot" className="scroll">
+          <Link href="#prot" className="scroll">
             scroll down
-          </a>
-          <a href="#prot" className="scroll__bar">
+          </Link>
+          <Link href="#prot" className="scroll__bar">
             <img src="/assets/img/banner/scroll-down.png" alt="img" />
-          </a>
+          </Link>
         </div>
       </div>
 
       <div className="banner__rightinfo">
         <div className="right__infoscroll">
-          <a href="#0" className="scroll">
+          <Link href="#0" className="scroll">
             Follow Me
-          </a>
-          <a href="#0" className="scroll__bar">
+          </Link>
+          <Link href="#0" className="scroll__bar">
             <img src="/assets/img/banner/scroll-down.png" alt="img" />
-          </a>
+          </Link>
         </div>
         <div className="banner__xlsocial">
           <ul className="banner__soci d-grid justify-content-center">
             <li>
-              <a href="https://www.facebook.com/MuhammadJahanzaibKhawja">
+              <Link href="https://www.facebook.com/MuhammadJahanzaibKhawja">
                 <i className="bi bi-facebook"></i>
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="https://www.instagram.com/muhammadjahanzaibkhawja">
+              <Link href="https://www.instagram.com/muhammadjahanzaibkhawja">
                 <i className="bi bi-instagram"></i>
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/">
+              <Link href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/">
                 <i className="bi bi-linkedin"></i>
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

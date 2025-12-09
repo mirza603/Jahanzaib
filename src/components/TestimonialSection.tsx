@@ -1,27 +1,33 @@
 export default function TestimonialSection() {
   const testimonials = [
     {
-      name: "Shawn Beltran",
+      name: "Fpoon",
       role: "CEO, Dubai Realty Hub",
-      testimonial: "Before working with Jahanzaib, our campaigns were inconsistent. His automation system alone doubled our appointment rate in 6 weeks.",
+      testimonial: "M. Jahanzaib truly excels in Social Media Marketing! His professionalism and strategic thinking, coupled with remarkable attention to detail, make his work stand out. Plus, his polite and proactive communication show a DEEP understanding of the task at hand.",
       rating: 5,
     },
     {
-      name: "John Methcel",
+      name: "ZCT Glassman",
       role: "Marketing Head, Property Avenue",
-      testimonial: "His approach to personal branding completely changed how clients perceive our team.",
+      testimonial: "He got great results for me with Facebook ads. He generated more leads in 1 week then I had generated the prior 6 months!",
       rating: 4,
     },
     {
-      name: "Nethon Jr",
+      name: "Arsen Abdish",
       role: "Freelance Designer",
-      testimonial: "I am absolutely thrilled with the results! They really understood my vision and helped bring it to life. A fantastic experience from start to finish.",
+      testimonial: "It was a pleasure working with Mr. M. Jahanzaib. He was always available, provided clear demonstrations, set everything up, and made all the necessary adjustments. The advertising campaign is already running. We look forward to collaborating with him on other projects. We are very pleased with his work. Thank you very much!",
+      rating: 5,
+    },
+      {
+      name: "Abdulla Al Ali",
+      role: "Freelance Designer",
+      testimonial: "I highly recommend Jahan for anyone looking to achieve great advertising results on Facebook. His expertise, creativity, and strategic approach will undoubtedly drive success for any business or brand. Communication was smooth and clear. I would work with him again.",
       rating: 5,
     },
   ];
 
   return (
-    <section className="testimonial__section pt-120 pb-120" id="testi">
+    <section className="testimonial__section pt-120" id="testi">
       <div className="container">
         <div className="project__head text-center">
           <span className="common__sub" data-aos="fade-up" data-aos-duration="1000">

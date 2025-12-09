@@ -13,6 +13,7 @@ import BlogSection from "../components/BlogSection";
 import FooterSection from "../components/FooterSection";
 import SubSidebar from "../components/SubSidebar";
 import ScrollToTop from "../components/ScrollToTop";
+import Stats from "@components/components/Stats";
 
 export default function Home() {
   return (
@@ -22,13 +23,14 @@ export default function Home() {
       <TextSliderOne />
       <AboutSection />
       <TextSliderTwo />
+      <Stats />
       {/* <AwardsSection /> */}
       {/* <ProjectsSection /> */}
       <ProjectMeetingSection />
       <ServicesSection />
       <ProcessSection />
       <TestimonialSection />
-      <BlogSection />
+      {/* <BlogSection /> */}
       <FooterSection />
       <SubSidebar />
       <ScrollToTop />

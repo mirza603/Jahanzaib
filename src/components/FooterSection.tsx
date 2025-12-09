@@ -1,3 +1,6 @@
+import Link from "next/link";
+import ContactSection from "./ContactSection";
+
 export default function FooterSection() {
   return (
     <footer className="footer__section" id="contact">
@@ -7,40 +10,41 @@ export default function FooterSection() {
             Get In Touch
           </div>
           <div className="row g-4">
-            <div className="col-lg-6">
-              <div className="get__content">
-                <h2 className="mb-4">Ready to Build Your Growth System?</h2>
-                <p>
-                  Let's talk about how Marketing, AI, branding, and automation can scale your business.
-                </p>
-                <a href="#0">Contact@muhammadjahanzaib.com</a>
+            <div className="col-lg-5">
+              <div className="process__item mb-4">
+                <span></span>
+                <h2 className="mb-4" style={{color:'#C9F31D'}}>Let's Talk For your Next Projects</h2>
+                <ul>
+                  <li className="fs-6">9+ Years of Experience </li>
+                  <li className="fs-6">Digital Marketing Consultant </li>
+                  <li className="fs-6">3M+ USD spent on Ads</li>
+                  <li className="fs-6">40M+ USD Revenue Generated</li>
+                </ul>
+                {/* <Link href="mailto:Contact@muhammadjahanzaib.com" className="mt-4 d-block" style={{fontSize:'20px', color:'#FFF'}}>Contact@muhammadjahanzaib.com</Link> */}
+              </div>
+                 <div className="pro__metting__content">
+              <div className="about__contbox__item pb-30" data-aos="fade-up" data-aos-duration="1000">
+                <span className="icon">
+                  <i className="bi bi-envelope"></i>
+                </span>
+                <span className="box">
+                  <span className="ptext fz-18 mb-1 d-block">Email</span>
+                  <Link href="#0">Contact@muhammadjahanzaib.com</Link>
+                </span>
+              </div>
+              <div className="about__contbox__item pb-30 pt-30" data-aos="fade-up" data-aos-duration="1500">
+                <span className="icon">
+                  <i className="bi bi-phone"></i>
+                </span>
+                <span className="box">
+                  <span className="ptext fz-18 mb-1 d-block">WhatsApp</span>
+                  <Link href="#0">(+971) 5690 04338</Link>
+                </span>
               </div>
             </div>
-            <div className="col-lg-6">
-              <div className="get__rightcontetn">
-                <div className="row g-4">
-                  <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="https://www.facebook.com/MuhammadJahanzaibKhawja" className="social__footer">
-                      Facebook<i className="bi bi-arrow-right"></i>
-                    </a>
-                  </div>
-                  <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/" className="social__footer">
-                      Linkedin<i className="bi bi-arrow-right"></i>
-                    </a>
-                  </div>
-                  <div className="col-lg-6 col-md-6 col-sm-6 m-auto mt-4">
-                    <a href="https://www.instagram.com/muhammadjahanzaibkhawja" className="social__footer">
-                      Instagram<i className="bi bi-arrow-right"></i>
-                    </a>
-                  </div>
-                  {/* <div className="col-lg-6 col-md-6 col-sm-6">
-                    <a href="#0" className="social__footer">
-                      Webflow<i className="bi bi-arrow-right"></i>
-                    </a>
-                  </div> */}
-                </div>
-              </div>
+            </div>
+            <div className="col-lg-7">
+              <ContactSection />
             </div>
           </div>
         </div>
@@ -50,19 +54,22 @@ export default function FooterSection() {
           <div className="copyright">
             <p className="white">
               {" "}
-              Copyright © 2025 <a href="#" className="base">Muhammad Jahanzaib Khawja</a> All rights reserved.
+              Copyright © 2025 <Link href="#" className="base">Muhammad Jahanzaib Khawja</Link> All rights reserved.
             </p>
             <ul className="terms">
               <li>
-                <a href="#0">Terms & Condition</a>
+                <Link href="https://www.linkedin.com/in/muhammad-jahanzaib-khawja/">Linkedin</Link>
               </li>
               <li>
-                <a href="#0">Privacy Policy</a>
+                <Link href="https://www.facebook.com/MuhammadJahanzaibKhawja">Facebook</Link>
+              </li>
+              <li>
+                <Link href="https://www.instagram.com/muhammadjahanzaibkhawja">Instagram</Link>
               </li>
             </ul>
-            <a href="#about" className="toparrow">
+            <Link href="#about" className="toparrow">
               <i className="bi bi-arrow-up-short"></i>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

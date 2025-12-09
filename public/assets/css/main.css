@@ -287,8 +287,18 @@ p {
 }
 @media (max-width: 767px) {
   .fz-30 {
-    font-size: 26px;
+    font-size: 19px;
   }
+ 
+}
+
+@media only screen and (max-width: 600px){
+     .banner__thumb img {
+        width: 233px!important;
+        position: relative;
+        left: -64px;
+        top: 10px;
+    }
 }
 
 .fz-32 {
