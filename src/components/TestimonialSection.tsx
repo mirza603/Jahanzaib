@@ -62,7 +62,7 @@ export default function TestimonialSection() {
           <div className="quote">
             <img src="/assets/img/testimonial/quote.png" alt="quote icon" />
           </div>
-          <div className="man1">
+          {/* <div className="man1">
             <img src="/assets/img/testimonial/man1.png" alt="customer 1" />
           </div>
           <div className="man2">
@@ -70,7 +70,7 @@ export default function TestimonialSection() {
           </div>
           <div className="man3">
             <img src="/assets/img/testimonial/man2.png" alt="customer 3" />
-          </div>
+          </div> */}
           <div className="test__shape">
             <img src="/assets/img/testimonial/testi-arrow.png" alt="testimonial arrow" />
           </div>

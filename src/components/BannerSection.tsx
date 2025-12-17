@@ -68,7 +68,7 @@ export default function BannerSection() {
 
       <div className="container">
         <div className="row g-4">
-          <div className="col-lg-8">
+          <div className="col-12 col-md-8">
             <div className="banner__content">
               <Link href="#0" className="bn__currently">
                 <span className="d-block">Currently available for freelance</span>
@@ -96,7 +96,7 @@ export default function BannerSection() {
               </div>
             </div>
           </div>
-          <div className="col-lg-4">
+          <div className="col-12 col-sm-12 col-md-4">
             <div className="banner__thumb" >
               <img src="/assets/img/man.png" alt="man-img" />
             </div>

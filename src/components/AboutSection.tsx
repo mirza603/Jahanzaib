@@ -13,7 +13,7 @@ export default function AboutSection() {
             data-aos-duration="1000"
           />
           <p className="descrp" data-aos="fade-up" data-aos-duration="1500">
-            I help businesses build scalable marketing systems that attract qualified leads, automate client acquisition, and grow with AI and performance marketing.</p>
+            I help businesses build scalable marketing & growth systems that attract qualified leads, automate client acquisition, and grow with better positioning, content, performance marketing, AI and automation.</p>
         </div>
 
         <div className="singletab">

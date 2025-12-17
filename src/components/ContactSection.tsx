@@ -33,7 +33,7 @@ export default function ContactSection() {
                     <input
                       type="text"
                       name="name"
-                      placeholder="Leonard Hofstadter"
+                      placeholder="Name"
                       value={formData.name}
                       onChange={(e) =>
                         setFormData({ ...formData, name: e.target.value })
@@ -46,7 +46,7 @@ export default function ContactSection() {
                     <input
                       type="email"
                       name="email"
-                      placeholder="support@gmail.com"
+                      placeholder="Email"
                       value={formData.email}
                       onChange={(e) =>
                         setFormData({ ...formData, email: e.target.value })
@@ -58,7 +58,7 @@ export default function ContactSection() {
                     <input
                       type="tel"
                       name="phone"
-                      placeholder="(+971) 5690 04338"
+                      placeholder="Phone Number"
                       value={formData.phone}
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })

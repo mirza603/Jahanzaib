@@ -1838,7 +1838,7 @@ p {
 }
 .header-section::before {
   position: absolute;
-  left: calc(15% - 40px);
+  left: calc(25% - 40px);
   top: 0;
   width: 1px;
   height: 100%;
@@ -2351,13 +2351,28 @@ p {
   left: calc(50% + 120px);
   bottom: 0;
 }
-@media (max-width: 1399px) {
+@media (max-width: 3000px) {
   .banner__thumb {
     left: calc(50% + 80px);
-    max-width: 500px;
+    max-width: 700px;
   }
   .banner__thumb img {
     width: 100%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .banner__thumb{
+    position: static!important;
+    width: 100%;
+    max-width: 1000%;
+  }
+ .banner__thumb img{
+    width: 100% !important;
+    position: static!important;
+}
+ .banner__section {
+    background-attachment: scroll!important;
   }
 }
 
