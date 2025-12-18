@@ -1,5 +1,4 @@
 "use client";
-
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 
@@ -42,7 +41,7 @@ export default function ContactSection() {
           headers: {
             "Content-Type": "application/json",
           },
-          body: JSON.stringify(formData), // 👈 capital keys
+          body: JSON.stringify(formData),
         }
       );
 
@@ -59,10 +58,10 @@ export default function ContactSection() {
 
         router.push("/thank-you");
       } else {
-        alert(data.message ?? "Message send nahi ho saka");
+        alert(data.message || "Message send nahi ho saka");
       }
-    } catch (err) {
-      console.error(err);
+    } catch (error) {
+      console.error(error);
       alert("Server error!");
     } finally {
       setLoading(false);
@@ -70,61 +69,101 @@ export default function ContactSection() {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="row g-4">
+    <section className="contact__section">
+      <div className="container">
+        <div className="row g-4">
+          <div
+            className="col-lg-12"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+          >
+            <div className="contact__box">
+              <div className="replay__box cmn__bg">
 
-      <input
-        type="text"
-        placeholder="Name"
-        value={formData.Name}
-        onChange={(e) =>
-          setFormData({ ...formData, Name: e.target.value })
-        }
-        required
-      />
+                <form onSubmit={handleSubmit} className="row g-4">
 
-      <input
-        type="email"
-        placeholder="Email"
-        value={formData.Email}
-        onChange={(e) =>
-          setFormData({ ...formData, Email: e.target.value })
-        }
-        required
-      />
+                  <div className="col-lg-6">
+                    <input
+                      type="text"
+                      placeholder="Name"
+                      value={formData.Name}
+                      onChange={(e) =>
+                        setFormData({ ...formData, Name: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
 
-      <input
-        type="tel"
-        placeholder="Phone"
-        value={formData.Phone}
-        onChange={(e) =>
-          setFormData({ ...formData, Phone: e.target.value })
-        }
-        required
-      />
+                  <div className="col-lg-6">
+                    <input
+                      type="email"
+                      placeholder="Email"
+                      value={formData.Email}
+                      onChange={(e) =>
+                        setFormData({ ...formData, Email: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
 
-      <input
-        type="text"
-        placeholder="Subject"
-        value={formData.Subject}
-        onChange={(e) =>
-          setFormData({ ...formData, Subject: e.target.value })
-        }
-        required
-      />
+                  <div className="col-lg-6">
+                    <input
+                      type="tel"
+                      placeholder="Phone Number"
+                      value={formData.Phone}
+                      onChange={(e) =>
+                        setFormData({ ...formData, Phone: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
 
-      <textarea
-        placeholder="Message"
-        value={formData.Message}
-        onChange={(e) =>
-          setFormData({ ...formData, Message: e.target.value })
-        }
-        required
-      />
+                  <div className="col-lg-6">
+                    <input
+                      type="text"
+                      placeholder="I would like to discuss"
+                      value={formData.Subject}
+                      onChange={(e) =>
+                        setFormData({ ...formData, Subject: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
 
-      <button type="submit" disabled={loading}>
-        {loading ? "Sending..." : "Send Message"}
-      </button>
+                  <div className="col-lg-12">
+                    <textarea
+                      rows={5}
+                      placeholder="Write Message"
+                      value={formData.Message}
+                      onChange={(e) =>
+                        setFormData({ ...formData, Message: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
 
-    </form>
+                  <div className="col-lg-12">
+                    <button
+                      type="submit"
+                      className="border-0 d-flex fw-500 cmn--btn align-items-center gap-2"
+                      disabled={loading}
+                    >
+                      <span className="get__text">
+                        {loading ? "Sending..." : "Send Message"}
+                      </span>
+                      <span>
+                        <i className="bi bi-arrow-right fz-20"></i>
+                      </span>
+                    </button>
+                  </div>
+
+                </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }
