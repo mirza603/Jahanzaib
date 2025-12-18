@@ -28,7 +28,7 @@ export default function FooterSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">Email</span>
-                  <Link href="#0">Contact@muhammadjahanzaib.com</Link>
+                  <Link href="mailto:contact@muhammadjahanzaib.com" style={{textTransform:'lowercase'}}>contact@muhammadjahanzaib.com</Link>
                 </span>
               </div>
               <div className="about__contbox__item pb-30 pt-30" data-aos="fade-up" data-aos-duration="1500">
@@ -37,7 +37,7 @@ export default function FooterSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">WhatsApp</span>
-                  <Link href="#0">(+971) 5690 04338</Link>
+                  <Link href="tel:+971569004338">(+971) 5690 04338</Link>
                 </span>
               </div>
             </div>
@@ -53,7 +53,7 @@ export default function FooterSection() {
           <div className="copyright">
             <p className="white">
               {" "}
-              Copyright © 2025 <Link href="#" className="base">Muhammad Jahanzaib Khawja</Link> All rights reserved.
+              Copyright © 2025 <Link href="/" className="base">Muhammad Jahanzaib Khawja</Link> All rights reserved.
             </p>
             <ul className="terms">
               <li>

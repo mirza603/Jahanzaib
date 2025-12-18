@@ -17,7 +17,7 @@ export default function ServicesSection() {
                 <div className="serial__adjust">
                   <span>{`0${n}`}</span>
                   <div className="cont">
-                    <h5>{["Marketing &", "Performance Marketing ", "Personal &", "Content &", "Qualified ", "AI, Automation &"][n - 1]}</h5>
+                    <h5>{["Marketing &", "Performance Marketing ", "Content", "Personal", "Qualified ", "AI, Automation &"][n - 1]}</h5>
                     <h2>
                       <a href="#services">
                         {[

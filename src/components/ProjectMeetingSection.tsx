@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function ProjectMeetingSection() {
   return (
     <section className="project__metting overhid pt-120 pb-120">
@@ -7,7 +9,7 @@ export default function ProjectMeetingSection() {
             <div className="pro__metting__content">
               <div className="project__head">
                 <span className="common__sub" data-aos="fade-down" data-aos-duration="1000">
-                  Need a Project?
+                  Need Clients?
                 </span>
                 <h2 className="fw-500" data-aos="fade-down" data-aos-duration="1600">
                   Let's Build Your Growth System
@@ -20,7 +22,7 @@ export default function ProjectMeetingSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">Email</span>
-                  <a href="#0">Contact@muhammadjahanzaib.com</a>
+                  <Link href="#0" style={{textTransform:'lowercase'}}>Contact@muhammadjahanzaib.com</Link>
                 </span>
               </div>
               <div className="about__contbox__item pb-30 pt-30" data-aos="fade-up" data-aos-duration="1500">
@@ -29,7 +31,7 @@ export default function ProjectMeetingSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">WhatsApp</span>
-                  <a href="#0">(+971) 5690 04338</a>
+                  <Link href="#0">(+971) 5690 04338</Link>
                 </span>
               </div>
             </div>

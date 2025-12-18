@@ -77,7 +77,7 @@ export default function BannerSection() {
                 </span>
               </Link>
               <h1>
-                <span className="hone"> AI-Driven Performance </span>
+                <span className="hone"> AI-Driven Performance &</span>
                 <span className="d-block designers" data-text="Growth Marketer">Growth Marketer</span>
               </h1>
               <div className="video__area">

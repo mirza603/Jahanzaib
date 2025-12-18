@@ -2373,7 +2373,12 @@ p {
 }
  .banner__section {
     background-attachment: scroll!important;
+    background-position: right center;
   }
+  .marquee-inner.to-left {
+  animation: marqueeLeft 5s linear infinite!important;
+}
+
 }
 
 .banner__leftinfo {
@@ -3277,7 +3282,7 @@ p {
     gap: 16px;
   }
   .service__unique__item .left__service .serial__adjust h5 {
-    font-size: 16px;
+    font-size: 21px;
     font-weight: 500;
   }
   .service__unique__item .left__service .serial__adjust h2 {

@@ -2,25 +2,25 @@ export default function TestimonialSection() {
   const testimonials = [
     {
       name: "Fpoon",
-      role: "CEO, Dubai Realty Hub",
+      role: "Co-Founder",
       testimonial: "M. Jahanzaib truly excels in Social Media Marketing! His professionalism and strategic thinking, coupled with remarkable attention to detail, make his work stand out. Plus, his polite and proactive communication show a DEEP understanding of the task at hand.",
       rating: 5,
     },
     {
       name: "ZCT Glassman",
-      role: "Marketing Head, Property Avenue",
+      role: "Founder",
       testimonial: "He got great results for me with Facebook ads. He generated more leads in 1 week then I had generated the prior 6 months!",
       rating: 4,
     },
     {
       name: "Arsen Abdish",
-      role: "Freelance Designer",
+      role: "Marketing Head",
       testimonial: "It was a pleasure working with Mr. M. Jahanzaib. He was always available, provided clear demonstrations, set everything up, and made all the necessary adjustments. The advertising campaign is already running. We look forward to collaborating with him on other projects. We are very pleased with his work. Thank you very much!",
       rating: 5,
     },
       {
       name: "Abdulla Al Ali",
-      role: "Freelance Designer",
+      role: "Co-Founder",
       testimonial: "I highly recommend Jahan for anyone looking to achieve great advertising results on Facebook. His expertise, creativity, and strategic approach will undoubtedly drive success for any business or brand. Communication was smooth and clear. I would work with him again.",
       rating: 5,
     },
