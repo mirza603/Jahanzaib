@@ -4,11 +4,11 @@ import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 
 type ContactFormData = {
-  name: string;
-  email: string;
-  phone: string;
-  subject: string;
-  message: string;
+  Name: string;
+  Email: string;
+  Phone: string;
+  Subject: string;
+  Message: string;
 };
 
 type ApiResponse = {
@@ -21,14 +21,14 @@ export default function ContactSection() {
   const router = useRouter();
 
   const [formData, setFormData] = useState<ContactFormData>({
-    name: "",
-    email: "",
-    phone: "",
-    subject: "",
-    message: "",
+    Name: "",
+    Email: "",
+    Phone: "",
+    Subject: "",
+    Message: "",
   });
 
-  const [loading, setLoading] = useState<boolean>(false);
+  const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -42,27 +42,27 @@ export default function ContactSection() {
           headers: {
             "Content-Type": "application/json",
           },
-          body: JSON.stringify(formData),
+          body: JSON.stringify(formData), // 👈 capital keys
         }
       );
 
       const data: ApiResponse = await res.json();
 
-      if (res.ok && (data.success === true || data.status === "success")) {
+      if (res.ok && (data.success || data.status === "success")) {
         setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          subject: "",
-          message: "",
+          Name: "",
+          Email: "",
+          Phone: "",
+          Subject: "",
+          Message: "",
         });
 
         router.push("/thank-you");
       } else {
         alert(data.message ?? "Message send nahi ho saka");
       }
-    } catch (error) {
-      console.error("Submit Error:", error);
+    } catch (err) {
+      console.error(err);
       alert("Server error!");
     } finally {
       setLoading(false);
@@ -70,82 +70,61 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="contact__section">
-      <div className="container">
-        <form onSubmit={handleSubmit} className="row g-4">
+    <form onSubmit={handleSubmit} className="row g-4">
 
-          <div className="col-lg-6">
-            <input
-              type="text"
-              placeholder="Name"
-              value={formData.name}
-              onChange={(e) =>
-                setFormData({ ...formData, name: e.target.value })
-              }
-              required
-            />
-          </div>
+      <input
+        type="text"
+        placeholder="Name"
+        value={formData.Name}
+        onChange={(e) =>
+          setFormData({ ...formData, Name: e.target.value })
+        }
+        required
+      />
 
-          <div className="col-lg-6">
-            <input
-              type="email"
-              placeholder="Email"
-              value={formData.email}
-              onChange={(e) =>
-                setFormData({ ...formData, email: e.target.value })
-              }
-              required
-            />
-          </div>
+      <input
+        type="email"
+        placeholder="Email"
+        value={formData.Email}
+        onChange={(e) =>
+          setFormData({ ...formData, Email: e.target.value })
+        }
+        required
+      />
 
-          <div className="col-lg-6">
-            <input
-              type="tel"
-              placeholder="Phone Number"
-              value={formData.phone}
-              onChange={(e) =>
-                setFormData({ ...formData, phone: e.target.value })
-              }
-              required
-            />
-          </div>
+      <input
+        type="tel"
+        placeholder="Phone"
+        value={formData.Phone}
+        onChange={(e) =>
+          setFormData({ ...formData, Phone: e.target.value })
+        }
+        required
+      />
 
-          <div className="col-lg-6">
-            <input
-              type="text"
-              placeholder="I would like to discuss"
-              value={formData.subject}
-              onChange={(e) =>
-                setFormData({ ...formData, subject: e.target.value })
-              }
-              required
-            />
-          </div>
+      <input
+        type="text"
+        placeholder="Subject"
+        value={formData.Subject}
+        onChange={(e) =>
+          setFormData({ ...formData, Subject: e.target.value })
+        }
+        required
+      />
 
-          <div className="col-lg-12">
-            <textarea
-              rows={5}
-              placeholder="Write Message"
-              value={formData.message}
-              onChange={(e) =>
-                setFormData({ ...formData, message: e.target.value })
-              }
-              required
-            />
-          </div>
+      <textarea
+        placeholder="Message"
+        value={formData.Message}
+        onChange={(e) =>
+          setFormData({ ...formData, Message: e.target.value })
+        }
+        required
+      />
 
-          <div className="col-lg-12">
-            <button
-              type="submit"
-              className="cmn--btn"
-              disabled={loading}
-            >
-              {loading ? "Sending..." : "Send Message"}
-            </button>
-          </div>
+      <button type="submit" disabled={loading}>
+        {loading ? "Sending..." : "Send Message"}
+      </button>
 
-        </form>
-      </div>
-    </section>
+    </form>
   );
 }
