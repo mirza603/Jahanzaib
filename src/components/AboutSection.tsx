@@ -51,7 +51,7 @@ export default function AboutSection() {
                             <div className="abox">
                               <div className="about__contbox__item">
                                 <span className="ptext fz-18 mb-20 d-block">Email</span>
-                                <Link href="mailto:Contact@muhammadjahanzaib.com" style={{fontSize:'15px'}}>Contact@muhammadjahanzaib.com</Link>
+                                <Link href="mailto:contact@muhammadjahanzaib.com" style={{fontSize:'15px', textTransform:'lowercase'}}>Contact@muhammadjahanzaib.com</Link>
                               </div>
                             </div>
                           </div>

@@ -22,7 +22,7 @@ export default function ProjectMeetingSection() {
                 </span>
                 <span className="box">
                   <span className="ptext fz-18 mb-1 d-block">Email</span>
-                  <Link href="#0" style={{textTransform:'lowercase'}}>Contact@muhammadjahanzaib.com</Link>
+                  <Link href="mailto:contact@muhammadjahanzaib.com" style={{textTransform:'lowercase'}}>contact@muhammadjahanzaib.com</Link>
                 </span>
               </div>
               <div className="about__contbox__item pb-30 pt-30" data-aos="fade-up" data-aos-duration="1500">

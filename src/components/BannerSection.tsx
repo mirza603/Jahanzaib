@@ -106,16 +106,16 @@ export default function BannerSection() {
 
       <div className="banner__leftinfo">
         <div className="left__infomobile">
-          <Link href="#0">
+          <Link href="tel:+971569004338">
             <img src="/assets/img/banner/dial.png" alt="img" />
           </Link>
-          <Link href="#0"> (+971)-56900-4338 </Link>
+          <Link href="tel:+971569004338"> (+971)-56900-4338 </Link>
         </div>
         <div className="right__infoscroll">
-          <Link href="#prot" className="scroll">
+          <Link href="#about" className="scroll">
             scroll down
           </Link>
-          <Link href="#prot" className="scroll__bar">
+          <Link href="#about" className="scroll__bar">
             <img src="/assets/img/banner/scroll-down.png" alt="img" />
           </Link>
         </div>

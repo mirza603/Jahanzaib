@@ -1,72 +1,71 @@
 "use client";
-import { FormEvent, useState } from "react";
+import { useState } from "react";
 import { useRouter } from "next/navigation";
-
-type ContactFormData = {
-  Name: string;
-  Email: string;
-  Phone: string;
-  Subject: string;
-  Message: string;
-};
-
-type ApiResponse = {
-  success?: boolean;
-  status?: string;
-  message?: string;
-};
 
 export default function ContactSection() {
   const router = useRouter();
 
-  const [formData, setFormData] = useState<ContactFormData>({
-    Name: "",
-    Email: "",
-    Phone: "",
-    Subject: "",
-    Message: "",
+  // State for form fields initialized to empty strings
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    subject: '',
+    message: ''
   });
 
+  // State for handling loading and error messages
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
-  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+ // Handle form field changes
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const { name, value } = e.target;
+    setFormData({
+      ...formData,
+      [name]: value
+    });
+  };
+
+
+// Handle form submission
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
     setLoading(true);
+    setError('');
+
+    // Validate required fields
+    if (!formData.name || !formData.email) {
+      setError('Name and Email are required.');
+      setLoading(false);
+      return;
+    }
 
     try {
-      const res = await fetch(
-        "https://muhammadjahanzaib.com/controller/mail.php",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify(formData),
-        }
-      );
+      const response = await fetch("https://muhammadjahanzaib.com/controller/oail.php", {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: new URLSearchParams(formData),
+      });
 
-      const data: ApiResponse = await res.json();
+      const result = await response.json();
 
-      if (res.ok && (data.success || data.status === "success")) {
-        setFormData({
-          Name: "",
-          Email: "",
-          Phone: "",
-          Subject: "",
-          Message: "",
-        });
-
-        router.push("/thank-you");
+      if (response.ok) {
+        router.push('/thankyou');
       } else {
-        alert(data.message || "Message send nahi ho saka");
+        setError(result.message || 'Failed to send email.');
       }
     } catch (error) {
-      console.error(error);
-      alert("Server error!");
+      setError('Something went wrong. Please try again later.');
     } finally {
       setLoading(false);
     }
   };
+
+
 
   return (
     <section className="contact__section">
@@ -83,25 +82,22 @@ export default function ContactSection() {
                 <form onSubmit={handleSubmit} className="row g-4">
 
                   <div className="col-lg-6">
-                    <input
-                      type="text"
-                      placeholder="Name"
-                      value={formData.Name}
-                      onChange={(e) =>
-                        setFormData({ ...formData, Name: e.target.value })
-                      }
-                      required
-                    />
+                           <input
+                            type="text"
+                            name="name"  // Ensure it matches state keys
+                            placeholder="First Name"
+                            value={formData.name}
+                            onChange={handleInputChange}
+                          />
                   </div>
 
                   <div className="col-lg-6">
                     <input
+                    name="email"
                       type="email"
                       placeholder="Email"
-                      value={formData.Email}
-                      onChange={(e) =>
-                        setFormData({ ...formData, Email: e.target.value })
-                      }
+                       value={formData.email}
+                            onChange={handleInputChange}
                       required
                     />
                   </div>
@@ -109,11 +105,10 @@ export default function ContactSection() {
                   <div className="col-lg-6">
                     <input
                       type="tel"
+                      name="phone"
                       placeholder="Phone Number"
-                      value={formData.Phone}
-                      onChange={(e) =>
-                        setFormData({ ...formData, Phone: e.target.value })
-                      }
+                       value={formData.phone}
+                            onChange={handleInputChange}
                       required
                     />
                   </div>
@@ -121,11 +116,10 @@ export default function ContactSection() {
                   <div className="col-lg-6">
                     <input
                       type="text"
+                      name="subject"
                       placeholder="I would like to discuss"
-                      value={formData.Subject}
-                      onChange={(e) =>
-                        setFormData({ ...formData, Subject: e.target.value })
-                      }
+                       value={formData.subject}
+                            onChange={handleInputChange}
                       required
                     />
                   </div>
@@ -133,11 +127,10 @@ export default function ContactSection() {
                   <div className="col-lg-12">
                     <textarea
                       rows={5}
+                      name="message"
                       placeholder="Write Message"
-                      value={formData.Message}
-                      onChange={(e) =>
-                        setFormData({ ...formData, Message: e.target.value })
-                      }
+                      value={formData.message}
+                            onChange={handleInputChange}
                       required
                     />
                   </div>
