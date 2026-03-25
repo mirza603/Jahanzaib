@@ -1,0 +1,96 @@
+.whatsapp-page {
+  background-color: #0e0e2c;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+}
+
+.card {
+  background-color: #1c1c3a;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease-in-out;
+}
+
+.card.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.whatsapp-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+  color: #c8f21d;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+@media(min-width: 640px) {
+  .button-group {
+    flex-direction: row;
+  }
+}
+
+.whatsapp-btn, .home-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 15px 30px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-btn {
+  background-color: #c8f21d;
+  color: #000;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebe57;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.home-btn {
+  background-color: #555;
+  color: #fff;
+}
+
+.home-btn:hover {
+  background-color: #333;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
